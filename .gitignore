@@ -1,0 +1,20 @@
+# Python virtual environments & packages
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Local environments & database backups
+backend/.env
+backend/fallback_interview.db
+
+# Node packages & build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Local IDE metadata
+.vscode/
+.idea/
+.gemini/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+flask
+flask-cors
+flask-sqlalchemy
+flask-jwt-extended
+mysql-connector-python
+google-generativeai
+python-dotenv
+PyPDF2
+cryptography
